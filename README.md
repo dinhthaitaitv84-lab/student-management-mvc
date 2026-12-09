@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Student Management MVC — bản mở rộng bài thực hành
 
 **Hướng dẫn cài đặt XAMPP, Fork/Clone đúng yêu cầu giáo viên, các chức năng mới, kiểm thử, Commit/Push, nộp LMS:** [Đọc HUONG_DAN_THUC_HANH.md](HUONG_DAN_THUC_HANH.md).
@@ -8,6 +9,8 @@ Bản bổ sung dựa trên mã nguồn gốc, giữ nguyên tên repository và
 
 ## Nội dung README gốc của tác giả
 
+=======
+>>>>>>> 685aaa4165176b7e5d5ee4dd44ac1ae70fb2fd06
 # Student Management MVC — Hướng dẫn khởi tạo dự án
 
 Dự án minh họa mô hình **MVC thuần PHP** cho ứng dụng quản lý sinh viên, sử dụng **PHP, MySQL/MariaDB, XAMPP và Visual Studio Code**.

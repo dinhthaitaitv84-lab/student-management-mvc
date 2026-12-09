@@ -7,18 +7,24 @@ $folders = @(
     "app/views/layouts",
     "app/views/auth",
     "app/views/students",
+<<<<<<< HEAD
     "app/views/classes",
     "app/views/majors",
     "app/views/users",
     "tests",
+=======
+>>>>>>> 685aaa4165176b7e5d5ee4dd44ac1ae70fb2fd06
     "public/css",
     "public/js"
 )
 
+<<<<<<< HEAD
 
 # Xác định thư mục chứa script thay vì phụ thuộc nơi mở Terminal.
 Set-Location -LiteralPath $PSScriptRoot
 
+=======
+>>>>>>> 685aaa4165176b7e5d5ee4dd44ac1ae70fb2fd06
 foreach ($folder in $folders) {
     New-Item -ItemType Directory -Path $folder -Force | Out-Null
 }
@@ -26,8 +32,11 @@ foreach ($folder in $folders) {
 # Tạo các file
 $files = @(
     "config/DataBase.php",
+<<<<<<< HEAD
     "config/helpers.php",
     "config/database.example.php",
+=======
+>>>>>>> 685aaa4165176b7e5d5ee4dd44ac1ae70fb2fd06
     "routes/Router.php",
     "app/models/UserModel.php",
     "app/models/MajorModel.php",
@@ -35,9 +44,12 @@ $files = @(
     "app/models/StudentModel.php",
     "app/controllers/AuthController.php",
     "app/controllers/StudentController.php",
+<<<<<<< HEAD
     "app/controllers/ClassController.php",
     "app/controllers/MajorController.php",
     "app/controllers/UserController.php",
+=======
+>>>>>>> 685aaa4165176b7e5d5ee4dd44ac1ae70fb2fd06
     "app/views/layouts/header.php",
     "app/views/layouts/footer.php",
     "app/views/layouts/sidebar.php",
@@ -46,6 +58,7 @@ $files = @(
     "app/views/students/detail.php",
     "app/views/students/create.php",
     "app/views/students/edit.php",
+<<<<<<< HEAD
     "app/views/classes/index.php",
     "app/views/classes/form.php",
     "app/views/majors/index.php",
@@ -57,6 +70,11 @@ $files = @(
     "README.md",
     "HUONG_DAN_THUC_HANH.md",
     "tests/smoke.php"
+=======
+    "public/css/style.css",
+    "public/index.php",
+    "README.md"
+>>>>>>> 685aaa4165176b7e5d5ee4dd44ac1ae70fb2fd06
 )
 
 foreach ($file in $files) {

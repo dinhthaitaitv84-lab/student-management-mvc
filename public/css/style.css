@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 :root {--navy:#102744;--ink:#152b42;--muted:#61758b;--canvas:#f3f6fb;--accent:#2473de;}
 html,body {min-height:100%;}
 body{background:var(--canvas);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif;}
@@ -15,3 +16,12 @@ body{background:var(--canvas);color:var(--ink);font-family:system-ui,-apple-syst
 .site-footer{font-size:.84rem;color:#71839a;border-top:1px solid #dfe6ef}
 .badge{font-weight:600}.table-mobile{min-width:680px}
 @media(max-width:768px){.page-title{font-size:1.25rem}.action-buttons{justify-content:flex-start}.table-mobile{min-width:650px}}
+=======
+body {
+    background-color: #f8f9fa;
+    padding-bottom: 70px;
+}
+.table th {
+    vertical-align: middle;
+}
+>>>>>>> 685aaa4165176b7e5d5ee4dd44ac1ae70fb2fd06
