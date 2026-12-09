@@ -1,0 +1,2 @@
+# Không cho truy cập trực tiếp mã nội bộ từ trình duyệt.
+Require all denied
